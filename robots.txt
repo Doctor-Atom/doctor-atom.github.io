@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://doctor-atom.github.io/sitemap.xml
+Sitemap: https://raymundolopez.com/sitemap.xml
